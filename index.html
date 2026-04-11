@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
   <script>
     tailwind.config = {
       theme: {
@@ -40,174 +41,6 @@
       },
     };
   </script>
-  <style>
-    :root {
-      --ds-glass-bg: rgba(255, 255, 255, 0.85);
-      --ds-mesh-1: radial-gradient(ellipse 70% 50% at 30% -10%, rgba(242, 196, 141, 0.15), transparent 50%);
-      --ds-mesh-2: radial-gradient(ellipse 60% 50% at 70% -10%, rgba(191, 147, 94, 0.1), transparent 50%);
-      --ds-mesh-3: transparent;
-    }
-    body {
-      font-family: "DM Sans", system-ui, sans-serif;
-      font-optical-sizing: auto;
-      background-color: #FAFAF9;
-      background-image: var(--ds-mesh-1), var(--ds-mesh-2), var(--ds-mesh-3);
-      color: #26140A;
-    }
-    .font-display { font-family: Fraunces, Georgia, serif; }
-    
-    /* Animations from Reference */
-    @keyframes animationIn {
-      0% {
-        opacity: 0;
-        transform: translateY(30px);
-        filter: blur(8px);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0);
-        filter: blur(0px);
-      }
-    }
-    .animate-on-scroll { animation-play-state: paused !important; }
-    .animate-on-scroll.animate { animation-play-state: running !important; }
-    
-    .glass-panel {
-      background: var(--ds-glass-bg);
-      backdrop-filter: blur(20px) saturate(1.2);
-      -webkit-backdrop-filter: blur(20px) saturate(1.2);
-    }
-    .glass-effect {
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-    .gradient-text {
-      background-clip: text;
-      -webkit-background-clip: text;
-      color: transparent;
-    }
-    .card-vertical-divider {
-      width: 1px;
-      background-image: linear-gradient(180deg,
-        transparent,
-        rgba(140, 93, 35, 0.2) 25%,
-        rgba(140, 93, 35, 0.45) 50%,
-        rgba(140, 93, 35, 0.2) 75%,
-        transparent
-      );
-    }
-    .card-divider {
-      height: 1px;
-      background-image: linear-gradient(90deg,
-        transparent,
-        rgba(140, 93, 35, 0.2) 20%,
-        rgba(140, 93, 35, 0.4) 50%,
-        rgba(140, 93, 35, 0.2) 80%,
-        transparent
-      );
-    }
-    [style*="--border-gradient"]::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      padding: 1px;
-      border-radius: var(--border-radius-before, inherit);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      background: var(--border-gradient);
-      pointer-events: none;
-    }
-    
-    .ds-label {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: #8C5D23;
-      margin-bottom: 1rem;
-      display: block;
-      font-weight: 600;
-    }
-    
-    /* Background Pattern */
-    .bg-grid-pattern {
-      background-image: radial-gradient(circle at 1px 1px, rgba(140, 93, 35, 0.05) 1px, transparent 0);
-      background-size: 32px 32px;
-    }
-
-    /* White Medical Grid System Adapted */
-    :root {
-      --gx-1: 6%;
-      --gx-2: 28%;
-      --gx-3: 62%;
-      --gx-4: 94%;
-      --gy-1: 100px;
-      --grid-color: rgba(140, 93, 35, 0.06);
-      --beam-color: rgba(191, 147, 94, 0.8);
-    }
-    .grid-line-v {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 1px;
-      background: var(--grid-color);
-      z-index: 0;
-    }
-    .grid-line-h {
-      position: absolute;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: var(--grid-color);
-      z-index: 0;
-    }
-    .marker {
-      position: absolute;
-      width: 5px;
-      height: 5px;
-      background-color: #8C5D23;
-      z-index: 30;
-      opacity: 0;
-      animation: fade-in 0.5s ease-out 1s forwards;
-    }
-    @keyframes fade-in {
-      0% { opacity: 0; }
-      100% { opacity: 1; }
-    }
-    @keyframes fadeUp {
-      0% { opacity: 0; transform: translateY(100%); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-    .animate-fade-up {
-      animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-    @keyframes beam-v {
-      0% { top: -200px; opacity: 0; }
-      10% { opacity: 1; }
-      90% { opacity: 1; }
-      100% { top: 100%; opacity: 0; }
-    }
-    .beam-v {
-      position: absolute;
-      width: 1px;
-      height: 200px;
-      background: linear-gradient(180deg, transparent, var(--beam-color), transparent);
-      z-index: 10;
-      opacity: 0;
-    }
-    @keyframes marquee-scroll { 
-      0% { transform: translateX(0); } 
-      100% { transform: translateX(-50%); } 
-    }
-    .animate-marquee { 
-      animation: marquee-scroll 30s linear infinite; 
-    }
-    .mask-linear-fade {
-      mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
-      -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
-    }
-  </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-brand-200 selection:text-brand-900">
 
@@ -215,7 +48,7 @@
   <nav class="fixed top-0 left-0 right-0 z-[100] glass-panel border-b border-brand-500/10 shadow-glass px-6 lg:px-12 h-20 flex items-center justify-between transition-all duration-300">
     <a href="#top" class="flex items-center gap-3 group">
       <div class="w-16 h-16 rounded-full overflow-hidden flex items-center justify-center shrink-0">
-        <img src="assets/logo_tp_2.png" alt="Logo Dra Thalita Pimentel" class="w-full h-full object-cover scale-[1.45] origin-center group-hover:scale-[1.55] transition-transform duration-300" />
+        <img src="assets/img/logo_tp_2.png" alt="Logo Dra Thalita Pimentel" class="w-full h-full object-cover scale-[1.45] origin-center group-hover:scale-[1.55] transition-transform duration-300" />
       </div>
       <span class="font-display text-xl text-brand-900 tracking-tight">Dra Thalita Pimentel</span>
     </a>
@@ -347,7 +180,7 @@
             
             <!-- Hero Image -->
             <div class="absolute inset-0 bg-brand-200/20 overflow-hidden">
-              <img src="assets/foto_thalita.png" alt="Dra. Thalita Pimentel" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+              <img src="assets/img/foto_thalita.png" alt="Dra. Thalita Pimentel" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
             </div>
             
           </div>
@@ -480,7 +313,7 @@
               onplay="document.getElementById('video-overlay-card').style.opacity = '0'; document.getElementById('video-gradient').style.opacity = '0';"
               onpause="document.getElementById('video-overlay-card').style.opacity = '1'; document.getElementById('video-gradient').style.opacity = '0.9';"
             >
-              <source src="assets/depoimento.mp4" type="video/mp4">
+              <source src="assets/video/depoimento.mp4" type="video/mp4">
               Seu navegador não suporta a tag de vídeo.
             </video>
 
@@ -582,7 +415,7 @@
         <!-- Resultado 1 -->
         <div class="[animation:animationIn_0.8s_ease-out_0.2s_both] animate-on-scroll group relative rounded-3xl overflow-hidden shadow-glass hover:shadow-glass-lg transition-all duration-500 hover:-translate-y-2 bg-white border border-white">
           <div class="relative aspect-square sm:aspect-[4/5] overflow-hidden bg-brand-100">
-            <img src="assets/lt.clinicaodontologica_1741982401_3588330923088639124_58037299640_1-13ade7b4-2076-4285-a3eb-f812b185391b.png" alt="Antes e Depois Clareamento" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <img src="assets/img/lt.clinicaodontologica_1741982401_3588330923088639124_58037299640_1-13ade7b4-2076-4285-a3eb-f812b185391b.png" alt="Antes e Depois Clareamento" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
           </div>
           <div class="p-6 bg-white relative z-10 border-t border-brand-100">
             <h3 class="font-display text-xl text-brand-900 mb-1">Estética Dental</h3>
@@ -593,7 +426,7 @@
         <!-- Resultado 2 -->
         <div class="[animation:animationIn_0.8s_ease-out_0.4s_both] animate-on-scroll group relative rounded-3xl overflow-hidden shadow-glass hover:shadow-glass-lg transition-all duration-500 hover:-translate-y-2 bg-white border border-white">
           <div class="relative aspect-square sm:aspect-[4/5] overflow-hidden bg-brand-100">
-            <img src="assets/lt.clinicaodontologica_1728420345_3474564146791410690_58037299640_1-3c2e7e88-5485-4734-bb60-f2ed2a3438e1.png" alt="Antes e Depois Limpeza" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <img src="assets/img/lt.clinicaodontologica_1728420345_3474564146791410690_58037299640_1-3c2e7e88-5485-4734-bb60-f2ed2a3438e1.png" alt="Antes e Depois Limpeza" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
           </div>
           <div class="p-6 bg-white relative z-10 border-t border-brand-100">
             <h3 class="font-display text-xl text-brand-900 mb-1">Saúde e Prevenção</h3>
@@ -604,7 +437,7 @@
         <!-- Resultado 3 -->
         <div class="[animation:animationIn_0.8s_ease-out_0.6s_both] animate-on-scroll group relative rounded-3xl overflow-hidden shadow-glass hover:shadow-glass-lg transition-all duration-500 hover:-translate-y-2 bg-white border border-white">
           <div class="relative aspect-square sm:aspect-[4/5] overflow-hidden bg-brand-100">
-            <img src="assets/lt.clinicaodontologica_1729526985_3483847317314618116_58037299640_1-1050a918-102a-4882-b0f6-d52b94fb1fe4.png" alt="Antes e Depois Implantes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <img src="assets/img/lt.clinicaodontologica_1729526985_3483847317314618116_58037299640_1-1050a918-102a-4882-b0f6-d52b94fb1fe4.png" alt="Antes e Depois Implantes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
           </div>
           <div class="p-6 bg-white relative z-10 border-t border-brand-100">
             <h3 class="font-display text-xl text-brand-900 mb-1">Reabilitação Oral</h3>
@@ -822,7 +655,7 @@
     <div class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-4">
         <div class="w-16 h-16 rounded-full overflow-hidden flex items-center justify-center shrink-0 shadow-warm-glow">
-          <img src="assets/logotp.png" alt="Logo Dra Thalita Pimentel" class="w-full h-full object-cover scale-[1.45] origin-center" />
+          <img src="assets/img/logotp.png" alt="Logo Dra Thalita Pimentel" class="w-full h-full object-cover scale-[1.45] origin-center" />
         </div>
         <div class="flex flex-col">
           <span class="font-display text-lg text-white tracking-tight leading-tight">Dra Thalita Pimentel</span>
@@ -836,22 +669,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      // Intersection Observer for Scroll Animations
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('animate');
-            // Optional: observer.unobserve(entry.target) if you only want it to animate once
-          }
-        });
-      }, { root: null, rootMargin: '0px', threshold: 0.1 });
-      
-      document.querySelectorAll('.animate-on-scroll').forEach(function (el) { 
-        observer.observe(el); 
-      });
-    })();
-  </script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
