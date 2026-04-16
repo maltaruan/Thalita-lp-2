@@ -76,7 +76,7 @@
   </div>
 
   <!-- Hero Section (Full Width & Immersive) -->
-  <main id="top" class="relative pt-20 min-h-[90vh] flex flex-col justify-center overflow-hidden">
+  <main id="top" class="relative pt-24 lg:pt-20 min-h-screen lg:min-h-[90vh] flex flex-col justify-center overflow-hidden">
     <div class="absolute inset-0 z-0 bg-grid-pattern opacity-60"></div>
     
     <!-- Decorative Blurs (Suave no topo) -->
@@ -86,19 +86,19 @@
       <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
         
         <!-- Left Content -->
-        <div class="lg:col-span-6 flex flex-col justify-center order-2 lg:order-1">
-          <h1 class="[animation:animationIn_0.8s_ease-out_0.3s_both] animate-on-scroll animate font-display text-4xl sm:text-5xl lg:text-[4.5rem] text-brand-900 tracking-tight leading-[1.1] lg:leading-[1.05] mb-6 lg:mb-8">
+        <div class="lg:col-span-6 flex flex-col justify-center order-2 lg:order-1 mt-8 lg:mt-0">
+          <h1 class="[animation:animationIn_0.8s_ease-out_0.3s_both] animate-on-scroll animate font-display text-4xl sm:text-5xl lg:text-[4.5rem] text-brand-900 tracking-tight leading-[1.1] lg:leading-[1.05] mb-6 lg:mb-8 text-center lg:text-left">
             Volte a sorrir <br class="hidden lg:block" />
             sem dor e <br class="hidden lg:block" />
             <span class="gradient-text bg-gradient-to-r from-brand-700 via-brand-500 to-brand-400">sem vergonha</span>
           </h1>
 
-          <p class="[animation:animationIn_0.8s_ease-out_0.5s_both] animate-on-scroll animate text-lg text-brand-700/80 leading-relaxed max-w-xl border-l-2 border-brand-300 pl-6 mb-10">
+          <p class="[animation:animationIn_0.8s_ease-out_0.5s_both] animate-on-scroll animate text-lg text-brand-700/80 leading-relaxed max-w-xl border-l-2 border-brand-300 pl-6 mb-10 mx-auto lg:mx-0 text-center lg:text-left">
             Aqui acreditamos que cuidar dos dentes é cuidar de quem você é. Você encontra acolhimento, tratamento de qualidade e a confiança de voltar a sorrir sem esconder nada.
           </p>
 
-          <div class="[animation:animationIn_0.8s_ease-out_0.7s_both] animate-on-scroll animate flex flex-col sm:flex-row items-start sm:items-center gap-4">
-            <a href="https://wa.me/5527997816197" target="_blank" class="group relative inline-flex items-center justify-center overflow-hidden rounded-full p-[2px] shadow-xl shadow-brand-500/20 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+          <div class="[animation:animationIn_0.8s_ease-out_0.7s_both] animate-on-scroll animate flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full">
+            <a href="https://wa.me/5527997816197" target="_blank" class="group relative inline-flex items-center justify-center overflow-hidden rounded-full p-[2px] shadow-xl shadow-brand-500/20 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto">
               <span class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,transparent_75%,#F2C48D_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span class="relative flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-700 to-brand-500 text-white text-base font-semibold px-8 py-4 w-full h-full">
                 Fale com a gente agora
@@ -114,8 +114,8 @@
           </div>
 
           <!-- Marquee / Trust Markers (from White Medical) -->
-          <div class="[animation:animationIn_0.8s_ease-out_0.9s_both] animate-on-scroll animate mt-14 pt-8 border-t border-brand-500/10">
-            <p class="text-[10px] font-bold tracking-widest text-brand-500/60 uppercase mb-6">
+          <div class="[animation:animationIn_0.8s_ease-out_0.9s_both] animate-on-scroll animate mt-10 lg:mt-14 pt-8 border-t border-brand-500/10">
+            <p class="text-[10px] font-bold tracking-widest text-brand-500/60 uppercase mb-6 text-center lg:text-left">
               Nossos Tratamentos
             </p>
             <div class="relative w-full max-w-full h-[40px] flex items-center mask-linear-fade overflow-hidden">
@@ -176,11 +176,11 @@
             <div class="beam-v" style="animation: beam-v 6s infinite 2s;"></div>
           </div>
 
-          <div class="relative rounded-[2.5rem] overflow-hidden border border-white shadow-glass-lg bg-gradient-to-br from-brand-100 to-white aspect-[4/5] max-h-[650px] group">
+          <div class="relative rounded-[2.5rem] overflow-hidden border border-white shadow-glass-lg bg-gradient-to-br from-brand-100 to-white aspect-[4/5] max-h-[500px] lg:max-h-[650px] group mx-auto w-full max-w-[400px] lg:max-w-none">
             
             <!-- Hero Image -->
             <div class="absolute inset-0 bg-brand-200/20 overflow-hidden">
-              <img src="assets/img/foto_thalita.png" alt="Dra. Thalita Pimentel" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+              <img src="assets/img/foto_thalita.png" alt="Dra. Thalita Pimentel" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
             </div>
             
           </div>
