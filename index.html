@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="pt-BR">
+<html class="scroll-smooth overflow-x-hidden" lang="pt-BR">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -42,7 +42,7 @@
     };
   </script>
 </head>
-<body class="min-h-screen antialiased selection:bg-brand-200 selection:text-brand-900">
+<body class="min-h-screen antialiased selection:bg-brand-200 selection:text-brand-900 overflow-x-hidden">
 
   <!-- Navbar -->
   <nav class="fixed top-0 left-0 right-0 z-[100] glass-panel border-b border-brand-500/10 shadow-glass px-6 lg:px-12 h-20 flex items-center justify-between transition-all duration-300">
@@ -80,13 +80,13 @@
     <div class="absolute inset-0 z-0 bg-grid-pattern opacity-60"></div>
     
     <!-- Decorative Blurs (Suave no topo) -->
-    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-300/15 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[150%] max-w-[800px] h-[400px] bg-brand-300/15 rounded-full blur-[120px] pointer-events-none"></div>
 
     <div class="relative z-10 w-full max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-12 py-12 lg:py-20">
       <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
         
         <!-- Left Content -->
-        <div class="lg:col-span-6 flex flex-col justify-center order-2 lg:order-1 mt-8 lg:mt-0">
+        <div class="lg:col-span-6 flex flex-col justify-center order-2 lg:order-1 mt-8 lg:mt-0 min-w-0 w-full">
           <h1 class="[animation:animationIn_0.8s_ease-out_0.3s_both] animate-on-scroll animate font-display text-4xl sm:text-5xl lg:text-[4.5rem] text-brand-900 tracking-tight leading-[1.1] lg:leading-[1.05] mb-6 lg:mb-8 text-center lg:text-left">
             Volte a sorrir <br class="hidden lg:block" />
             sem dor e <br class="hidden lg:block" />
@@ -99,14 +99,14 @@
 
           <div class="[animation:animationIn_0.8s_ease-out_0.7s_both] animate-on-scroll animate flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full">
             <a href="https://wa.me/5527997816197" target="_blank" class="group relative inline-flex items-center justify-center overflow-hidden rounded-full p-[2px] shadow-xl shadow-brand-500/20 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 w-full sm:w-auto">
-              <span class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,transparent_75%,#F2C48D_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+              <span class="absolute inset-[-100%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,transparent_75%,#F2C48D_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span class="relative flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-700 to-brand-500 text-white text-base font-semibold px-8 py-4 w-full h-full">
                 Fale com a gente agora
                 <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
               </span>
             </a>
             <a href="#tratamentos" class="group relative hidden sm:inline-flex items-center justify-center overflow-hidden rounded-full p-[2px] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
-              <span class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,transparent_75%,#8C5D23_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+              <span class="absolute inset-[-100%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,transparent_75%,#8C5D23_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span class="relative flex items-center justify-center gap-2 rounded-full bg-white/80 backdrop-blur-md text-brand-800 text-base font-semibold px-8 py-4 w-full h-full group-hover:bg-white transition-colors duration-300">
                 Ver tratamentos
               </span>
@@ -160,7 +160,7 @@
         </div>
 
         <!-- Right Content (Image / Glass Card) -->
-        <div class="lg:col-span-6 relative [animation:animationIn_0.8s_ease-out_0.4s_both] animate-on-scroll animate order-1 lg:order-2">
+        <div class="lg:col-span-6 relative [animation:animationIn_0.8s_ease-out_0.4s_both] animate-on-scroll animate order-1 lg:order-2 min-w-0 w-full">
           
           <!-- White Medical Markers -->
           <div class="hidden lg:block marker -top-[2.5px] -left-[2.5px]"></div>
